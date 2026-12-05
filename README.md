@@ -477,6 +477,11 @@ Before using the report for business decisions, validate the following:
 6.  Hover over visuals to inspect available tooltips.
 7.  Clear slicers to return to the full dataset view.
 
+
+## 📊 Power BI Dashboard
+
+🔗 [View Asian_paints Power BI Dashboard](https://drive.google.com/file/d/1ykQhEVFPYViVLSLp3ZkibtVQjx1n-xzz/view?usp=sharing)
+
 ------------------------------------------------------------------------
 
 ## 👤 Author
