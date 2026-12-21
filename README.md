@@ -162,6 +162,9 @@ The project contains the following 11 datasets:
                                                      reference data
   ------------------------------------------------------------------------
 
+### Project Explaination Video Link:
+
+[Asian_Paint](
 ### Main Fields Used in the Report
 
 **FactSales** - `costamount` - `customerID` - `datekey` - `dealerID` -
